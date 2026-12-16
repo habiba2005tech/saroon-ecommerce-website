@@ -1,0 +1,313 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | SAROON</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar navbar-expand-lg navbar-light bg-white saroon-navbar sticky-top">
+    <div class="container">
+
+        <a class="navbar-brand saroon-logo" href="index.html">SAROON</a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNavbar">
+
+            <ul class="navbar-nav mx-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="shop.html">Shop</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="contact.html">Contact</a>
+                </li>
+            </ul>
+
+            <div class="navbar-icons">
+                <a href="#" class="nav-icon">Search</a>
+                <a href="#" class="nav-icon">Bag (0)</a>
+            </div>
+
+        </div>
+    </div>
+</nav>
+
+
+<!-- ================= CONTACT HERO ================= -->
+
+<section class="contact-hero">
+    <div class="container text-center">
+
+        <p class="section-subtitle">WE ARE HERE TO HELP</p>
+
+        <h1>Let's Talk</h1>
+
+        <p>
+            Have a question, suggestion, or simply want to say hello?
+            We'd love to hear from you.
+        </p>
+
+    </div>
+</section>
+
+
+<!-- ================= CONTACT SECTION ================= -->
+
+<section class="contact-section">
+    <div class="container">
+
+        <div class="row g-5">
+
+            <!-- Contact Information -->
+
+            <div class="col-lg-5">
+
+                <div class="contact-info">
+
+                    <p class="section-subtitle">GET IN TOUCH</p>
+
+                    <h2>We'd Love to<br>Hear From You.</h2>
+
+                    <p class="contact-description">
+                        Whether you need assistance with an order,
+                        have questions about our collections, or
+                        want to share your thoughts, feel free to contact us.
+                    </p>
+
+
+                    <div class="contact-info-item">
+                        <h6>Email</h6>
+                        <p>hello@example.com</p>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <h6>Customer Support</h6>
+                        <p>Monday – Friday</p>
+                        <p>10:00 AM – 6:00 PM</p>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <h6>Follow Us</h6>
+                        <div class="contact-socials">
+                            <a href="#">Instagram</a>
+                            <a href="#">Facebook</a>
+                            <a href="#">Pinterest</a>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Contact Form -->
+
+            <div class="col-lg-7">
+
+                <div class="contact-form-wrapper">
+
+                    <h3>Send Us a Message</h3>
+
+                    <p>Fill out the form below and we'll get back to you.</p>
+
+                    <form id="contactForm">
+
+                        <div class="row">
+
+                            <div class="col-md-6 mb-4">
+                                <label for="contactName">Your Name</label>
+                                <input
+                                    type="text"
+                                    class="form-control"
+                                    id="contactName"
+                                    name="name"
+                                    placeholder="Enter your name"
+                                    required>
+                            </div>
+
+                            <div class="col-md-6 mb-4">
+                                <label for="contactEmail">Email Address</label>
+                                <input
+                                    type="email"
+                                    class="form-control"
+                                    id="contactEmail"
+                                    name="email"
+                                    placeholder="Enter your email"
+                                    required>
+                            </div>
+
+                        </div>
+
+
+                        <div class="mb-4">
+                            <label for="contactSubject">Subject</label>
+                            <input
+                                type="text"
+                                class="form-control"
+                                id="contactSubject"
+                                name="subject"
+                                placeholder="What is this about?"
+                                required>
+                        </div>
+
+
+                        <div class="mb-4">
+                            <label for="contactMessage">Your Message</label>
+                            <textarea
+                                class="form-control"
+                                id="contactMessage"
+                                name="message"
+                                rows="6"
+                                placeholder="Write your message here..."
+                                required></textarea>
+                        </div>
+
+
+                        <button type="submit" class="btn contact-submit-btn">
+                            Send Message
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ================= BOTTOM CTA ================= -->
+
+<section class="contact-cta">
+    <div class="container text-center">
+
+        <p class="section-subtitle">DISCOVER SAROON</p>
+
+        <h2>Find Your Everyday Elegance.</h2>
+
+        <a href="shop.html" class="btn saroon-btn">
+            Explore Collection
+        </a>
+
+    </div>
+</section>
+
+
+<footer class="saroon-footer">
+
+    <div class="container">
+
+        <div class="row g-4">
+
+            <!-- Brand Information -->
+            <div class="col-12 col-lg-4">
+
+                <a href="index.html" class="footer-logo">
+                    SAROON
+                </a>
+
+                <p class="footer-description">
+                    Modern essentials. Timeless expression.
+
+                    Discover thoughtfully designed fashion
+                    for your everyday elegance.
+                </p>
+
+            </div>
+
+            <!-- Explore -->
+            <div class="col-4 col-lg-2">
+
+                <h5 class="footer-heading">EXPLORE</h5>
+
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+            </div>
+
+            <!-- Customer Care -->
+            <div class="col-4 col-lg-3">
+
+                <h5 class="footer-heading">CUSTOMER CARE</h5>
+
+                <ul class="footer-links">
+                    <li><a href="#">Shipping Information</a></li>
+                    <li><a href="#">Returns & Exchanges</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">FAQs</a></li>
+                </ul>
+
+            </div>
+
+            <!-- Social Media -->
+            <div class="col-4 col-lg-3">
+
+                <h5 class="footer-heading">FOLLOW US</h5>
+
+                <ul class="footer-links">
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Pinterest</a></li>
+                </ul>
+
+            </div>
+
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+
+            <p>© 2026 SAROON. ALL RIGHTS RESERVED.</p>
+
+            <p>DESIGNED WITH ELEGANCE.</p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Custom JS -->
+<script src="assets/js/script.js"></script>
+
+</body>
+</html>
